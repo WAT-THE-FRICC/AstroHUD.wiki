@@ -6,9 +6,12 @@ All of the values are in the format of "R G B A" with RGB being red, green, and 
 All of the layout customizations have readme instructions included. Most involve copying them to `resource/ui`.
 Note that some layout customizations will conflict.
 
+# Themes
+I added a few themes to emulate yAhud and some other HUDs. For each theme, some layout customizations might need to be installed.
+
 # Fonts
 ### Provided font customizations
-Currently supports custom fonts, just go to the AstroHUD/Customizations/[fontname]/clientscheme_astrofonts.res file, copy it, and paste it into AstroHUD/resource. It WILL overwrite the existing file but it is fine.
+Currently supports custom fonts, just go to the AstroHUD/resource/clientscheme_astrofonts.res file, and remove the double slashes `//` before the font's associated line.
 
 Fonts provided are:
 * Glacial Indifference (regular, bold, and a self-edited version)
