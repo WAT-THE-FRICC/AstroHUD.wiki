@@ -1,3 +1,11 @@
+# Colors
+To customize the HUD colors (health, overheal, low health, ammo, Uber etc, go to the clientscheme_colors.res file. It is extensively annotated to make your time easier.
+All of the values are in the format of "R G B A" with RGB being red, green, and blue; and A being opacity.
+
+# Layout
+All of the layout customizations have readme instructions included. Most involve copying them to `resource/ui`.
+Note that some layout customizations will conflict.
+
 # Fonts
 ### Provided font customizations
 Currently supports custom fonts, just go to the AstroHUD/Customizations/[fontname]/clientscheme_astrofonts.res file, copy it, and paste it into AstroHUD/resource. It WILL overwrite the existing file but it is fine.
@@ -29,10 +37,3 @@ Go to the clientscheme_astrofonts.res file, scroll down to the section with "Cus
 Then go to `resource/customfonts/_custom.res` and `_custom_menufonts.res`. In most text editors, use Ctrl+F to open up the Find/Replace function. Use the "Replace All" button to instantly replace everything that matches a certain word or words.
 Find `GlacialIndifference-Medium` and replace it with your primary font.
 Find `GlacialIndifference-Regular` and replace it with your secondary font.
-
-# Colors
-To customize the HUD colors (health, overheal, low health, ammo, Uber etc, go to the clientscheme_colors.res file. It is extensively annotated to make your time easier.
-All of the values are in the format of "R G B A" with RGB being red, green, and blue; and A being opacity.
-
-# Layout
-All of the layout customizations have readme instructions included. Most involve copying them to `resource/ui`.
